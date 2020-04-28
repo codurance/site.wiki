@@ -4,9 +4,18 @@
 
 ### What we're aiming for
 
-It's good if the information for a UI design system comes from UI designers. Take a look at [our styleguide](https://zeroheight.com/4a8d92689/p/528079-codurance-styleguide) on **[Zero Height](https://zeroheight.com/)** for some of the work done to introduce a consistency to our branding. Sections like [colours](https://zeroheight.com/4a8d92689/p/16e2b2-colours) and [typography](https://zeroheight.com/4a8d92689/p/177fc3-typography) relate to the website UI.
+It's good if the information for a UI design system comes from UI designers. 
 
-Get invited to projects like [this one](https://assets.adobe.com/id/urn:aaid:sc:EU:3e8d2e9d-d53f-454c-8bf6-1cf932c28805?view=difile) on **[Adobe XD](https://www.adobe.com/uk/products/xd.html)**  And generally just speak to the designers **in person**, on **Slack** ([#design-requests](https://codurance.slack.com/archives/CQSK052P8)), via **Trello** ([design-requests](https://trello.com/b/z80JOpLp/design-requests)) or through whatever tools we're using at the time.
+Take a look at [our styleguide](https://zeroheight.com/4a8d92689/p/528079-codurance-styleguide) on **[Zero Height](https://zeroheight.com/)** for some of the work done. Sections like [colours](https://zeroheight.com/4a8d92689/p/16e2b2-colours) and [typography](https://zeroheight.com/4a8d92689/p/177fc3-typography) relate to the website UI.
+
+To build a relationship with our designers, get invited to projects like [this one](https://assets.adobe.com/id/urn:aaid:sc:EU:3e8d2e9d-d53f-454c-8bf6-1cf932c28805?view=difile) on **[Adobe XD](https://www.adobe.com/uk/products/xd.html)** and generally just speak to the designers about the design system.
+
+#### Contact the designers
+
+- **in person**
+- on **Slack** ([#design-requests](https://codurance.slack.com/archives/CQSK052P8) channel)
+- via **Trello** ([Design Requests](https://trello.com/b/z80JOpLp/design-requests) board) or 
+- through whatever tools we're using at the time.
 
 ### Approach
 
@@ -26,3 +35,5 @@ With this pull request [#1723](https://github.com/codurance/site/pull/1723) we h
 If in doubt about replacing an existing breakpoint with one of these, speak to the designers.
 
 If supplied with a new design and unsure which breakpoints to use, speak to the designers.
+
+[See the description of this pull request for more info](https://github.com/codurance/site/pull/1723)
