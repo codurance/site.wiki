@@ -1,5 +1,3 @@
-# Notes on the website development
-
 ## UI design system
 
 ### What we're aiming for
