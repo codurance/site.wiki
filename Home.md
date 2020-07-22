@@ -8,6 +8,8 @@ It's good if the information for a UI design system comes from UI designers.
 
 Take a look at [our styleguide](https://zeroheight.com/4a8d92689/p/528079-codurance-styleguide) on **[Zero Height](https://zeroheight.com/)** for some of the work done. Sections like [colours](https://zeroheight.com/4a8d92689/p/16e2b2-colours) and [typography](https://zeroheight.com/4a8d92689/p/177fc3-typography) relate to the website UI.
 
+The sass file with the typography is located in _src/assets/custom/css/_sass/_typography.scss_ and for colours _src/assets/custom/css/_sass/_colors.scss_
+
 To build a relationship with our designers, get invited to projects like [this one](https://assets.adobe.com/id/urn:aaid:sc:EU:3e8d2e9d-d53f-454c-8bf6-1cf932c28805?view=difile) on **[Adobe XD](https://www.adobe.com/uk/products/xd.html)** and generally just speak to the designers about the design system.
 
 #### Contact the designers
